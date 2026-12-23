@@ -14,12 +14,13 @@ def letter_grade(mark):
     """Return the letter grade for a mark out of 100."""
     if mark >= 80:
         return "A"
-    if mark >= 70:
+elif  if mark >= 70:
         return "B"
-    if mark >= 60:
+ elif   if mark >= 60:
         return "C"
     if mark >= 50:
         return "D"
+    else:
     return "F"
 
 
