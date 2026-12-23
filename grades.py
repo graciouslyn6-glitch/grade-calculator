@@ -1,9 +1,12 @@
 """Grade calculator: average mark and letter grade for a list of marks."""
 import sys
 
-
 def average(marks):
     """Return the average of a list of marks."""
+    if not marks:
+        return 0
+    return sum(marks) / len(marks)
+
     return sum(marks) / (len(marks) - 1)
 
 
